@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flores Mágicas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <audio id="backgroundMusic" loop>
+        <source src="audio/lovely.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+</head>
+<body>
+    <div class="flower-container">
+        <!-- Contenedor del frasco mágico -->
+        <div class="magic-jar-container">
+            <!-- Frasco -->
+            <div class="magic-jar">
+                <!-- Tapa del frasco -->
+                <div class="jar-lid"></div>
+                
+                <!-- Cuerpo del frasco con efecto de vidrio -->
+                <div class="jar-glass">
+                    <!-- Contenido del frasco -->
+                    <div class="jar-content">
+                        <img src="imagenes/frasco-flor.png" alt="Flor Mágica" class="jar-flower">
+                        
+                        <!-- Partículas mágicas dentro del frasco -->
+                        <div class="magic-particles">
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                            <div class="particle"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Reflejos en el vidrio -->
+                    <div class="glass-reflection"></div>
+                </div>
+                
+                <!-- Base del frasco -->
+                <div class="jar-base"></div>
+            </div>
+            
+            <!-- Brillo alrededor del frasco -->
+            <div class="jar-glow"></div>
+        </div>
+        
+        <!-- Flores flotantes alrededor del frasco -->
+        <div class="floating-flowers">
+            <!-- Flores existentes -->
+            <div class="floating" style="--delay: 0s; top: 10%; left: 10%;">
+                <img src="imagenes/flor.png" alt="Flor" class="floating-flower">
+            </div>
+            <div class="floating" style="--delay: 1.5s; top: 10%; right: 10%;">
+                <img src="imagenes/flor.png" alt="Flor" class="floating-flower">
+            </div>
+            <div class="floating" style="--delay: 3s; bottom: 15%; left: 15%;">
+                <img src="imagenes/flor.png" alt="Flor" class="floating-flower">
+            </div>
+            <div class="floating" style="--delay: 4.5s; bottom: 15%; right: 15%;">
+                <img src="imagenes/flor.png" alt="Flor" class="floating-flower">
+            </div>
+            
+            <!-- Nuevas flores adicionales -->
+            <div class="floating" style="--delay: 0.5s; top: 15%; left: 20%;">
+                <img src="imagenes/flor1.png" alt="Flor 1" class="floating-flower">
+            </div>
+            <div class="floating" style="--delay: 2s; top: 20%; right: 15%;">
+                <img src="imagenes/flor2.png" alt="Flor 2" class="floating-flower">
+            </div>
+            <div class="floating" style="--delay: 3.5s; bottom: 20%; left: 10%;">
+                <img src="imagenes/flor3.png" alt="Flor 3" class="floating-flower">
+            </div>
+            <div class="floating" style="--delay: 5s; bottom: 25%; right: 20%;">
+                <img src="imagenes/flor1.png" alt="Flor 1" class="floating-flower">
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio (oculto) -->
+    <audio id="backgroundMusic" loop preload="auto" style="display: none;">
+        <source src="audio/lovely.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <!-- Efectos de partículas -->
+    <div class="particles-container">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Sobre -->
+    <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body">
+            <span class="envelope-text">Abreme</span>
+        </div>
+    </div>
+
+    <!-- Modal de la carta -->
+    <div class="modal" id="letterModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">&times;</button>
+            <div class="paper">
+                <h2>Para ti,</h2>
+                <p>Espero que te haya ido bien en este dia. Eres alguien muy especial y quería recordártelo de esta manera.</p>
+                <p>Que esta flor sea un recordatorio de lo valiosa que eres.</p>
+                <p>
+                    Estas flores son para ti ,tan bonitas
+                    como tu :3
+                </p>
+                <div class="flower-signature">🌸</div>
+            </div>
+        </div>
+    </div>
+
+   
+    <script src="script.js"></script>
+</body>
+</html>
